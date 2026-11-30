@@ -1,0 +1,5 @@
+# /play/ 사이트만 다룬다. 다른 경로에는 규칙을 두지 않는다.
+User-agent: *
+Disallow: /play/obs/
+
+Sitemap: https://monandoll.github.io/play/sitemap-index.xml
